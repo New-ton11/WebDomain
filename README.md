@@ -1,2 +1,4 @@
-# WebDomain
-Can see a list of movies you want and also get to download it.
+ # HOW TO ACCESS TONBOX
+1. CLick "TonboX"
+2. Download the file.
+3. Open with any web browser
